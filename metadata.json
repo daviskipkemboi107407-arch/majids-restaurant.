@@ -1,0 +1,6 @@
+{
+  "name": "Majid's Restaurant",
+  "description": "An elegant Swahili, Asian, and Continental restaurant in Nakuru CBD, Kenya, offering exceptional cuisine in a warm environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
